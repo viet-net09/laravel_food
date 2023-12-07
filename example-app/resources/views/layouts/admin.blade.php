@@ -53,7 +53,7 @@
 
             <!-- Nav Item - Pages Collapse Menu -->
             <li class="nav-item">
-                <a class="nav-link" href="charts.html" >
+                <a class="nav-link" href="{{ route('category.index') }}" >
                     <i class="fas fa-fw fa-folder"></i>
                     <span>Danh mục sản phẩm</span></a>
             </li>
@@ -89,7 +89,7 @@
             </li>
 
             <li class="nav-item">
-                <a class="nav-link" href="charts.html" >
+                <a class="nav-link" href="{{ route('role.index') }}" >
                     <i class="fas fa-fw fa-folder"></i>
                     <span>Quản lý phân quyền</span></a>
             </li>
